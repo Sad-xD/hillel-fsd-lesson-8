@@ -197,3 +197,25 @@ body{
     color: inherit;
     font-size: 16px;
 }
+
+
+@media (max-width: 1024px) {
+    .main-info__txt-header {
+        font-size: 48px;
+    }
+}
+
+@media (max-width: 768px) {
+    .main-info__txt-header {
+        font-size: 36px;
+    }
+}
+
+@media (max-width: 480px) {
+    .main-info__txt-header {
+        font-size: 30px;
+    }
+    .main-info__img{
+      display: none;
+    }
+}
